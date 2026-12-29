@@ -1,5 +1,7 @@
 There is no ChangeNOW promo code that any checkout-tracking site can confirm working right now. The codes circulating on coupon pages are community-submitted, their verification reports are split, and one tracker that logs real shopper results puts the last confirmed working code six weeks back. That doesn't mean you have to accept the full quoted fee. ChangeNOW currently runs several no-code cashback deals paid in NOW tokens, with end dates between December 29, 2026 and March 6, 2027. This article covers which codes are worth a try and in what order, where the promo field actually sits, what a "20% off" code really discounts, and the no-code offers that beat most coupons.
 
+<img width="3014" height="1473" alt="image" src="https://github.com/user-attachments/assets/95b75ea8-f425-4b2f-9e12-b76135ad19a8" />
+
 > **In a hurry?** The most-reported code right now is **5824C9211E7E** (20% off swap fees), but checkout reports are mixed. The verified no-code deals return 0.1–0.3% in NOW tokens and need no code at all. 👉 [check ChangeNOW's live offers and start a swap](https://changenow.app.link/referral?link_id=56d031efe07433)
 
 ## Do any ChangeNOW promo codes work right now?
